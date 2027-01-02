@@ -60,8 +60,8 @@ export default function BoxCard({ size, selected, onSelect }) {
           <span className="font-semibold text-foreground">US$150</span>
         </div>
         <div className="flex items-center justify-between text-xs">
-          <span className="text-muted-foreground">Concierge Fulfillment</span>
-          <span className="text-muted-foreground">US$20 (hotel bill)</span>
+          <span className="text-muted-foreground">Hotel Concierge &amp; Amenity Service</span>
+          <span className="text-muted-foreground">US$25 (hotel bill)</span>
         </div>
         <div className="flex items-center justify-between text-xs">
           <span className="text-muted-foreground">Shipping Insurance</span>

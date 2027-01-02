@@ -334,8 +334,8 @@ export default function ShipmentDeclarationForm({ order, items, onProceed, onSig
               <p className="font-bold text-[10px] mt-0.5">SENDITHOME · FedEx / DHL</p>
             </div>
             <div className="p-2">
-              <p className="text-[9px] text-gray-500 uppercase">Transit &amp; Activation</p>
-              <p className="font-bold text-[10px] mt-0.5">$30 online + $20 hotel</p>
+              <p className="text-[9px] text-gray-500 uppercase">Amenity Box &amp; Membership</p>
+              <p className="font-bold text-[10px] mt-0.5">$150 online + $25 hotel</p>
             </div>
             <div className="p-2">
               <p className="text-[9px] text-gray-500 uppercase">Est. Transit Time</p>

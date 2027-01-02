@@ -23,12 +23,14 @@ const sections = [
   },
   {
     icon: Smile,
-    title: '3. Benefits of Global Membership',
+    title: '3. Your Amenity Boxes & Global Membership',
     list: [
-      'Exclusive Global Member Rates until 31 December 2029.',
-      'Premium Transit Protection on eligible shipments.',
-      'Shipment tracking.',
-      'Digital customs processing.',
+      'First amenity box — US$150, inclusive of Global Membership.',
+      'Each subsequent amenity box — US$150.',
+      'Maximum of 4 amenity boxes per eligible traveller within a 12-month membership period.',
+      'One amenity box per participating country, per visit, per eligible traveller.',
+      'Premium Transit Protection of up to US$3,000 included with every eligible amenity box.',
+      'Shipment tracking and digital customs processing on every box.',
       'Access to new destinations and exclusive member offers.',
     ],
   },
@@ -149,9 +151,10 @@ export default function FrictionFreeShoppingPass({ open, onClose }) {
               </div>
 
               {/* Min spend note */}
-              <p className="text-center text-xs text-muted-foreground mt-6">
-                Min spend US$1,500 · Personal Shopping Only
-              </p>
+              <div className="text-center text-xs text-muted-foreground mt-6 space-y-1">
+                <p>Hotel Concierge &amp; Amenity Service: US$25 — billed separately to your hotel account.</p>
+                <p>Min spend US$1,500 · Personal Shopping Only</p>
+              </div>
 
               {/* CTA at bottom */}
               <div className="mt-6 text-center">

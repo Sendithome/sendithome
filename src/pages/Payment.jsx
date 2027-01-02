@@ -155,6 +155,10 @@ export default function Payment() {
           <span className="text-muted-foreground">Premium Transit Protection (Declared Value up to US$3,000)</span>
           <span className="text-green-600">Included</span>
         </div>
+        <div className="flex justify-between text-sm">
+          <span className="text-muted-foreground">Hotel Concierge &amp; Amenity Service</span>
+          <span className="text-muted-foreground">US$25 — billed to hotel account</span>
+        </div>
         <div className="rounded-xl border border-dashed border-accent/40 bg-accent/5 p-3 mt-2">
           <div className="flex items-start justify-between gap-3">
             <div>

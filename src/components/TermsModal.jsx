@@ -23,7 +23,7 @@ export default function TermsModal({ open, onClose, type = 'terms' }) {
     },
     {
       heading: '5. Fees & Payment',
-      body: 'The total shipping fee is US$50 per box, regardless of size (10kg or 20kg). This is split into: US$30 "Transit Protection & Activation" paid online at checkout, and US$20 "Concierge Fulfillment" charged to your hotel bill. All online payments are processed securely via Stripe.',
+      body: 'Your first amenity box is US$150 (10kg or 20kg), inclusive of a 12-month Global Membership. Each subsequent amenity box is US$150. A maximum of four amenity boxes may be shipped per eligible traveller within a 12-month membership period, and one amenity box per participating country, per visit, per eligible traveller. Premium Transit Protection of up to US$3,000 is included with every eligible amenity box. A separate "Hotel Concierge & Amenity Service" fee of US$25 is billed directly to your hotel account by the hotel. All online payments are processed securely via Stripe.',
     },
     {
       heading: '6. Customs & Duties',
@@ -39,7 +39,7 @@ export default function TermsModal({ open, onClose, type = 'terms' }) {
     },
     {
       heading: '9. Liability & Transit Protection',
-      body: 'The US$30 Transit Protection fee covers your shipment against loss or total damage during transit, up to the declared value of your items. Claims must be submitted within 14 days of the expected delivery date with supporting evidence (photos, receipts). SIH is not liable for consequential or indirect losses.',
+      body: 'Premium Transit Protection of up to US$3,000 is included with every eligible amenity box, covering loss or total damage during transit up to the declared value of your items. Claims must be submitted within 14 days of the expected delivery date with supporting evidence (photos, receipts). SIH is not liable for consequential or indirect losses.',
     },
     {
       heading: '10. Account & Security',
@@ -47,7 +47,7 @@ export default function TermsModal({ open, onClose, type = 'terms' }) {
     },
     {
       heading: '11. Cancellations & Refunds',
-      body: 'You may cancel your shipment free of charge before the box has been collected by the courier. Once collected, cancellations are not possible, but Transit Protection claims may be filed per section 9. Refunds for the US$30 online fee, if applicable, will be processed back to your original payment method.',
+      body: 'You may cancel your shipment free of charge before the box has been collected by the courier. Once collected, cancellations are not possible, but Transit Protection claims may be filed per section 9. Refunds for the US$150 amenity box fee, if applicable, will be processed back to your original payment method.',
     },
     {
       heading: '12. Acceptable Use',

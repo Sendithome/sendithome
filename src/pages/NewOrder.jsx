@@ -266,7 +266,7 @@ export default function NewOrder() {
               <div className="flex items-center gap-2 bg-white/10 border border-white/20 rounded-xl px-4 py-3">
                 <Package className="w-4 h-4 text-accent shrink-0" />
                 <p className="text-sm text-white">
-                  Shipping to <strong>{form.destination_country}</strong> · <span className="text-accent font-bold">$150 checkout</span> <span className="text-white/60 text-xs">(+ $20 hotel bill · incl. Global Membership)</span>
+                  Shipping to <strong>{form.destination_country}</strong> · <span className="text-accent font-bold">$150 checkout</span> <span className="text-white/60 text-xs">(+ $25 hotel bill · incl. Global Membership)</span>
                 </p>
               </div>
             )}
@@ -352,8 +352,8 @@ export default function NewOrder() {
                   <span className="text-sm font-semibold text-foreground">$150 — paid online</span>
                 </div>
                 <div className="flex justify-between items-center">
-                  <span className="text-sm text-muted-foreground">Concierge Fulfillment</span>
-                  <span className="text-sm font-semibold text-foreground">$20 — hotel bill</span>
+                  <span className="text-sm text-muted-foreground">Hotel Concierge &amp; Amenity Service</span>
+                  <span className="text-sm font-semibold text-foreground">$25 — hotel bill</span>
                 </div>
                 <div className="flex justify-between items-center">
                   <span className="text-sm text-muted-foreground">Shipping Insurance</span>
@@ -363,7 +363,7 @@ export default function NewOrder() {
                   <span className="font-bold text-foreground">Due Now</span>
                   <span className="text-xl font-bold text-accent">$150 USD</span>
                 </div>
-                <p className="text-[10px] text-muted-foreground pt-0.5">Membership valid through Dec 31, 2029 · Future shipments US$75/box</p>
+                <p className="text-[10px] text-muted-foreground pt-0.5">12-month Global Membership · Each additional amenity box US$150 (max 4 per membership)</p>
               </div>
             </div>
 

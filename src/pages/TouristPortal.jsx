@@ -449,12 +449,12 @@ export default function TouristPortal() {
                 </div>
                 <div className="px-4 py-3 space-y-2 text-sm">
                   <div className="flex justify-between">
-                    <span className="text-muted-foreground">Transit Protection &amp; Activation</span>
-                    <span className="font-semibold">$30 USD</span>
+                    <span className="text-muted-foreground">Amenity Box &amp; Global Membership</span>
+                    <span className="font-semibold">$150 USD</span>
                   </div>
                   <div className="flex justify-between">
-                    <span className="text-muted-foreground">Concierge Fulfillment</span>
-                    <span className="text-muted-foreground">$20 — charged to hotel bill</span>
+                    <span className="text-muted-foreground">Hotel Concierge &amp; Amenity Service</span>
+                    <span className="text-muted-foreground">$25 — charged to hotel bill</span>
                   </div>
                   <div className="flex justify-between">
                     <span className="text-muted-foreground">Payment Status</span>

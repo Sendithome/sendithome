@@ -1,13 +1,18 @@
-// Checkout & Activation pricing model
-// US$150 paid online at checkout — includes the current shipment,
-// Premium Global Membership (valid through Dec 31, 2029), and US$3,000 shipping insurance.
-// A separate US$20 concierge fee is charged to the hotel room bill.
-// Returning members ship any 10kg/20kg box for US$75 at participating destinations.
+// Amenity box & Global Membership pricing model
+// First amenity box: US$150 — inclusive of Global Membership (12-month membership period).
+// Each subsequent amenity box: US$150.
+// Maximum of 4 amenity boxes per eligible traveller within a 12-month membership period.
+// One amenity box per participating country, per visit, per eligible traveller.
+// Premium Transit Protection of up to US$3,000 included with every eligible amenity box.
+// Hotel Concierge & Amenity Service: US$25, billed separately to the guest's hotel account.
 export const CHECKOUT_TOTAL = 150;
-export const HOTEL_CONCIERGE_FEE = 20;
-export const FUTURE_MEMBER_RATE = 75;
+export const SUBSEQUENT_BOX_RATE = 150;
+export const HOTEL_CONCIERGE_FEE = 25;
 export const INSURANCE_COVERAGE = 3000;
-export const MEMBERSHIP_VALID_UNTIL = 'Dec 31, 2029';
+export const MAX_BOXES_PER_MEMBERSHIP = 4;
+export const BOXES_PER_COUNTRY_PER_VISIT = 1;
+export const MEMBERSHIP_PERIOD_MONTHS = 12;
+export const MEMBERSHIP_VALID_UNTIL = '12 months from activation';
 
 // Legacy aliases (kept for any existing imports)
 export const PLATFORM_FEE_TOTAL = CHECKOUT_TOTAL;
